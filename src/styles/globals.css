@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@plugin "tailwind-scrollbar";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.dark {
+  color-scheme: dark;
+  --background: #242424;
+  --foreground: white;
+}
+
+.light {
+  color-scheme: light;
+  --background: #FBF9F1;
+  --foreground: black;
+}
+
+@layer components {
+  .heroButton {
+    @apply rounded-full px-6 py-2 text-xs uppercase tracking-widest text-black transition-all hover:text-[#F7AB0A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7AB0A] dark:text-gray-400;
+  }
+
+  .projectButton {
+    @apply rounded-full border border-[#242424] px-6 py-2 text-xs uppercase tracking-widest text-black transition-all hover:border-[#F7AB0A] hover:text-[#F7AB0A] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F7AB0A] dark:text-gray-400;
+  }
+
+  .contactInput {
+    @apply rounded-sm border-b border-[#242424] bg-slate-400/10 px-6 py-4 text-black placeholder-gray-500 outline-none transition-all hover:border-[#F7AB0A]/40 focus:border-[#F7AB0A] focus-visible:ring-2 focus-visible:ring-[#F7AB0A]/60 dark:text-white;
+  }
+}
