@@ -50,7 +50,9 @@ const WorkExperience = ({ experiences = [] }: Props) => {
             </p>
             <ul className="ml-5 list-disc space-y-4 text-left text-base lg:text-lg">
               {experience.description?.map((item, index) => (
-                <li key={index}>{item}</li>
+                <li key={index} className="whitespace-pre-line">
+                  {item}
+                </li>
               ))}
             </ul>
           </article>
